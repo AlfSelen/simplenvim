@@ -1,0 +1,30 @@
+
+# LSPs
+
+# Golang -> install it
+
+#gopls
+go install golang.org/x/tools/gopls@latest
+#lua-lsp
+#https://github.com/LuaLS/lua-language-server/releases
+
+# Ruff linter for python
+uv tool install ruff@latest
+
+#Tinymist
+# https://github.com/Myriad-Dreamin/tinymist/releases/tag/v0.13.22
+
+# Ruby
+sudo apt install ruby-full
+sudo gem install ruby-lsp
+sudo gem install bundler
+
+# Bash
+# Shellcheck
+sudo apt install shellcheck
+# https://github.com/bash-lsp/bash-language-server/releases/tag/server-5.6.0
+# install node
+# https://nodejs.org/en/download v22
+nvm install 22
+sudo apt install npm
+npm i -g bash-language-server
