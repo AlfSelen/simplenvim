@@ -30,11 +30,14 @@ vim.pack.add({
 	{ src = "https://github.com/echasnovski/mini.pick" },
 	{ src = "https://github.com/neovim/nvim-lspconfig" },
 	{ src = "https://github.com/chomosuke/typst-preview.nvim" },
-	{ src = 'https://github.com/NvChad/showkeys',             opt = true },
+	{ src = "https://github.com/folke/which-key.nvim" },
+	{ src = "https://github.com/preservim/nerdtree" },
 })
 vim.cmd("colorscheme vague")
 vim.cmd(":hi statusline guibg=NONE")
 
+-- Nerd tree
+vim.keymap.set('n', '<leader>n', ":NERDTreeToggle<CR>")
 --auto complete
 vim.api.nvim_create_autocmd('LspAttach', {
 	callback = function(ev)
@@ -48,8 +51,6 @@ vim.api.nvim_create_autocmd('LspAttach', {
 })
 
 vim.cmd("set completeopt+=noselect")
-require "showkeys".setup({ position = "top-right" })
--- require "showkeys".setup({})
 require "mini.pick".setup()
 require "oil".setup()
 
